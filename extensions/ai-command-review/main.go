@@ -6,8 +6,6 @@
 package main
 
 import (
-	"strings"
-
 	"github.com/opskat/extensions/ai-command-review/aireview"
 	opskat "github.com/opskat/opskat/pkg/extsdk"
 )
@@ -54,15 +52,13 @@ func review(ctx *opskat.ToolContext, item opskat.ReviewItem) opskat.ReviewResult
 		opskat.Log("error", "read settings: "+err.Error())
 		return reviewError(reasonNotConfigured)
 	}
-	str := func(key string) string {
-		v, _ := view.Values[key].(string)
-		return strings.TrimSpace(v)
-	}
-	model := str("model")
+	// 宿主保存设置时已校验：model 不是空就是一个存在的模型，reasoning_effort 是枚举里的一个。
+	model, _ := view.Values["model"].(string)
 	if model == "" {
 		return reviewError(reasonNotConfigured)
 	}
-	effort := reasoningEffort(str("reasoning_effort"))
+	setting, _ := view.Values["reasoning_effort"].(string)
+	effort := reasoningEffort(setting)
 	maxTokens := aireview.MaxTokens
 	if effort != opskat.ReasoningOff {
 		maxTokens = aireview.MaxTokensThinking
