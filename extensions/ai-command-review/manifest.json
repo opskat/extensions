@@ -1,0 +1,16 @@
+{
+  "name": "ai-command-review",
+  "version": "0.1.0",
+  "minAppVersion": "1.17.0",
+  "hostABI": "1.2",
+  "backend": {
+    "runtime": "wasm",
+    "binary": "main.wasm"
+  },
+  "permissions": {
+    "ai": true
+  },
+  "contributes": {
+    "commandReviewer": true
+  }
+}

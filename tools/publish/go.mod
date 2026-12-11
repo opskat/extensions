@@ -3,7 +3,7 @@ module github.com/opskat/extensions/tools/publish
 go 1.26.0
 
 require (
-	github.com/opskat/opskat v1.16.0
+	github.com/opskat/opskat v1.16.1-0.20261210045716-f6d03b21e0e2
 	go.uber.org/zap v1.28.0
 )
 
