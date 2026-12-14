@@ -3,7 +3,7 @@ module github.com/opskat/extensions/ai-command-review
 go 1.26.0
 
 require (
-	github.com/opskat/opskat v1.16.1-0.20261210045716-f6d03b21e0e2
+	github.com/opskat/opskat v1.17.0
 	github.com/stretchr/testify v1.12.1
 )
 
