@@ -1,0 +1,13 @@
+{
+  "extension.displayName": "AI Command Review",
+  "extension.description": "Reviews commands with an AI model you choose under Assisted approval and Autopilot, stopping destructive, disruptive, security-changing or data-leaking ones",
+
+  "settings.model.title": "Review model",
+  "settings.model.desc": "The model that reviews commands. Pick a fast, cheap one: every command to review waits for it. Until one is chosen, reviews fail as not configured.",
+  "settings.reasoningEffort.title": "Reasoning effort",
+  "settings.reasoningEffort.desc": "Independent of the reasoning effort in conversations. The higher it is, the longer each command waits.",
+  "settings.reasoningEffort.off": "Off",
+  "settings.reasoningEffort.low": "Low",
+  "settings.reasoningEffort.medium": "Medium",
+  "settings.reasoningEffort.high": "High"
+}

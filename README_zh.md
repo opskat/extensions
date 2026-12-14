@@ -25,7 +25,7 @@ extensions/<name>/
   dist/           # 构建产物，已被 git 忽略
 ```
 
-目前的扩展：[`elasticsearch`](./extensions/elasticsearch)、[`oracle`](./extensions/oracle)（「SQL 数据库」资产的 Oracle Database 驱动）。
+目前的扩展：[`elasticsearch`](./extensions/elasticsearch)、[`oracle`](./extensions/oracle)（「SQL 数据库」资产的 Oracle Database 驱动）、[`jev-command-review`](./extensions/jev-command-review)（用 TypeSafe 的 Jev 模型审核 AI 执行的命令）、[`ai-command-review`](./extensions/ai-command-review)（用你选的 AI 模型审核 AI 执行的命令）。
 
 ## 构建与测试
 

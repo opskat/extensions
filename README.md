@@ -29,7 +29,8 @@ extensions/<name>/
 
 Current extensions: [`elasticsearch`](./extensions/elasticsearch), [`oracle`](./extensions/oracle)
 (the Oracle Database driver of SQL database assets), [`jev-command-review`](./extensions/jev-command-review)
-(reviews AI-run commands with TypeSafe's Jev model).
+(reviews AI-run commands with TypeSafe's Jev model), [`ai-command-review`](./extensions/ai-command-review)
+(reviews AI-run commands with an AI model you choose).
 
 ## Build and test
 

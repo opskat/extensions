@@ -1,0 +1,13 @@
+{
+  "extension.displayName": "AI 命令审核",
+  "extension.description": "在辅助审批与 Autopilot 下，用你选的 AI 模型审核命令，拦下破坏数据、中断服务、修改安全配置或泄露数据的命令",
+
+  "settings.model.title": "审核模型",
+  "settings.model.desc": "用来审核命令的模型。建议选响应快、便宜的模型，每条要审的命令都要等它。没选之前审核按未配置失败。",
+  "settings.reasoningEffort.title": "思考深度",
+  "settings.reasoningEffort.desc": "与对话里的思考深度互不影响，开得越高每条命令等得越久。",
+  "settings.reasoningEffort.off": "关闭",
+  "settings.reasoningEffort.low": "低",
+  "settings.reasoningEffort.medium": "中",
+  "settings.reasoningEffort.high": "高"
+}
