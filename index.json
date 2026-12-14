@@ -2,6 +2,54 @@
   "format": 1,
   "extensions": [
     {
+      "name": "ai-command-review",
+      "display": {
+        "en": {
+          "name": "AI Command Review",
+          "description": "Reviews commands with an AI model you choose under Assisted approval and Autopilot, stopping destructive, disruptive, security-changing or data-leaking ones"
+        },
+        "zh-CN": {
+          "name": "AI 命令审核",
+          "description": "在辅助审批与 Autopilot 下，用你选的 AI 模型审核命令，拦下破坏数据、中断服务、修改安全配置或泄露数据的命令"
+        }
+      },
+      "icon": "sparkles",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "hostABI": "1.2",
+          "minAppVersion": "1.17.0",
+          "permissions": {
+            "fs": {
+              "read": null,
+              "write": null
+            },
+            "credentials": "",
+            "kerberos": false,
+            "network": {
+              "http": null,
+              "allowPrivate": false,
+              "assetEndpoint": false,
+              "assetRoute": false,
+              "settingsEndpoint": false
+            },
+            "ai": true
+          },
+          "contributes": {
+            "databaseDrivers": null,
+            "commandReviewer": true
+          },
+          "size": 1664460,
+          "publishedAt": "2026-12-14T09:12:01Z",
+          "source": {
+            "type": "oci",
+            "ref": "ghcr.io/opskat/extensions/ai-command-review:0.1.0",
+            "sha256": "12722332d478ef5ee98b333e74f8c235a374451374d4043ae0f4e2f5dbe8fe50"
+          }
+        }
+      ]
+    },
+    {
       "name": "elasticsearch",
       "display": {
         "en": {
